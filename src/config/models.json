@@ -1,0 +1,12 @@
+{
+    "Llama-3.1-8B-Instruct": {
+        "model_path": "/home/lousy/codeworks/XFlex/model/Meta-Llama-3.1-8B-Instruct",
+        "num_layers": 32,
+        "num_heads": 32
+    },
+    "Qwen-2.5-7B-Instruct": {
+        "model_path": "Qwen/Qwen2.5-7B-Instruct",
+        "num_layers": 28,
+        "num_heads": 28
+    }
+}
